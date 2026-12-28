@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Sitemap line is added after SITE.url is set in content.js
