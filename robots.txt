@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-# Sitemap line is added after SITE.url is set in content.js
+
+Sitemap: https://ghanashyamdahal.github.io/ghanashyam-dahal-website/sitemap.xml

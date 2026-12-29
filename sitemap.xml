@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Set SITE.url in content.js and build again before publishing. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://YOUR-DOMAIN.example/</loc></url>
+  <url><loc>https://ghanashyamdahal.github.io/ghanashyam-dahal-website/</loc></url>
 </urlset>
